@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>lumen-02-ekranlar</title>
+<link rel="stylesheet" href="base.css">
+<style>
+.lm { color:#F3F6F8; font-family:'Plus Jakarta Sans'; }
+.lm .pill svg{width:13px;height:13px}
+.lm .a-icon svg{width:20px;height:20px}
+.lm-tab{position:absolute;left:0;right:0;bottom:0;height:76px;display:flex;align-items:center;justify-content:space-around;padding:0 10px 12px;background:linear-gradient(180deg,rgba(11,13,16,0),rgba(11,13,16,.96) 30%);border-top:1px solid rgba(255,255,255,.07);z-index:5}
+.lm-tab .t{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10px;font-weight:600;color:#8B95A1;width:62px}
+.lm-tab .t svg{width:22px;height:22px}
+.lm-tab .t.on{color:#C9F24D}
+.lm-tab .t.on svg{filter:drop-shadow(0 0 10px rgba(201,242,77,.5))}
+.lm-h{display:flex;align-items:center;justify-content:space-between;padding:6px 18px 0}
+.lm-icbtn{width:40px;height:40px;border-radius:50%;background:#15191E;display:flex;align-items:center;justify-content:center;color:#F3F6F8;flex:none;position:relative}
+.lm-icbtn svg{width:19px;height:19px}
+</style></head>
+<body>
+<div class="board" style="background:#0B0D10;color:#F3F6F8">
+  <div class="dots" style="opacity:.5"></div>
+  <div class="blob" style="width:620px;height:620px;background:rgba(201,242,77,.14);left:500px;top:260px"></div>
+  <div class="bd-top rel">
+    <div><div class="bd-index" style="color:#C9F24D">Lumen — Mobil Uygulama · 02</div><h2 class="bd-title">İlk açılıştan günlük kullanıma</h2></div>
+    <p class="bd-sub" style="color:#AEB7C2">Onboarding, kart yönetimi ve harcama analizi; aynı görsel dil, tutarlı bileşenler ve net bir hiyerarşiyle.</p>
+  </div>
+  <div class="bd-body rel" style="gap:56px;align-items:flex-end;padding-bottom:26px">
+    <div class="col" style="align-items:center;gap:20px"><div class="row gap12"><span class="pill" style="background:rgba(201,242,77,.12);color:#C9F24D;height:26px">01 · Onboarding</span><span style="font-size:14px;color:#B8C0CA;font-weight:600">Değer önerisi & giriş</span></div><div class="phone "><div class="island"></div><div class="screen" style="background:#0B0D10;"><div class="sbar" style="color:#fff;background:transparent"><span>9:41</span><svg viewBox="0 0 52 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="1" width="3" height="11" rx="1"/><path d="M25 4.2c2.4-2 6.2-2 8.6 0l-1.3 1.4c-1.7-1.4-4.3-1.4-6 0L25 4.2Zm2.7 2.9c.9-.8 2.3-.8 3.2 0l-1.6 1.8-1.6-1.8Z"/><rect x="38" y="1.5" width="11" height="9" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="40" y="3.5" width="7" height="5" rx="1.2"/><rect x="50" y="4.2" width="1.6" height="3.6" rx=".8"/></svg></div>
+<div class="lm grow rel col" style="overflow:hidden">
+  <div class="rel" style="padding:26px 26px 0">
+    <div style="font-size:31px;font-weight:800;letter-spacing:-.035em;line-height:1.08">Paranın kontrolü,<br><span style="color:#C9F24D">tek ekranda.</span></div>
+  </div>
+  <div class="rel grow">
+    <div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:440px;height:440px;border-radius:50%;background:radial-gradient(circle,rgba(201,242,77,.28),rgba(78,217,160,.05) 55%,transparent 70%)"></div>
+    <div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:250px;height:250px;border-radius:50%;border:1px solid rgba(201,242,77,.30)"></div>
+    <div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:318px;height:318px;border-radius:50%;border:1px solid rgba(201,242,77,.13)"></div>
+    <div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-54%) rotate(-9deg) translateX(-26px);width:196px;opacity:.6">
+<div style="height:124px;border-radius:24px;padding:19px 20px;position:relative;overflow:hidden;background:linear-gradient(135deg,#E4FF86 0%,#BDF25F 38%,#4ED9A0 100%);color:#0B0D10;box-shadow:0 30px 60px rgba(0,0,0,.5)">
+  <div style="position:absolute;right:-46px;top:-52px;width:190px;height:190px;border-radius:50%;border:30px solid rgba(11,13,16,.07)"></div>
+  <div style="position:absolute;left:-60px;bottom:-90px;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,.22)"></div>
+  <div class="between rel"><b style="font-size:19px;letter-spacing:-.03em;font-weight:800">lumen</b><span style="font-size:10px;font-weight:800;letter-spacing:.12em;opacity:.65">PLATINUM</span></div>
+  <div style="width:36px;height:27px;border-radius:7px;margin-top:17px;background:linear-gradient(135deg,#1b1f24,#3e454d);position:relative;overflow:hidden">
+    <i style="position:absolute;left:0;right:0;top:12px;height:1.5px;background:rgba(255,255,255,.25)"></i><i style="position:absolute;top:0;bottom:0;left:17px;width:1.5px;background:rgba(255,255,255,.25)"></i>
+  </div>
+  <div class="between" style="position:absolute;left:20px;right:20px;bottom:17px">
+    <div><div style="font-size:15px;font-weight:700;letter-spacing:.12em">•••• 4821</div><div style="font-size:10px;font-weight:600;opacity:.6;margin-top:2px">ELİF YILMAZ</div></div>
+    <div style="text-align:right"><div style="font-size:11px;font-weight:800;letter-spacing:.06em">VISA</div><div style="font-size:10px;font-weight:600;opacity:.6;margin-top:2px">12/29</div></div>
+  </div>
+</div></div>
+    <div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-46%) rotate(5deg) translateX(22px);width:212px">
+<div style="height:134px;border-radius:24px;padding:19px 20px;position:relative;overflow:hidden;background:linear-gradient(135deg,#E4FF86 0%,#BDF25F 38%,#4ED9A0 100%);color:#0B0D10;box-shadow:0 30px 60px rgba(0,0,0,.6)">
+  <div style="position:absolute;right:-46px;top:-52px;width:190px;height:190px;border-radius:50%;border:30px solid rgba(11,13,16,.07)"></div>
+  <div style="position:absolute;left:-60px;bottom:-90px;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,.22)"></div>
+  <div class="between rel"><b style="font-size:19px;letter-spacing:-.03em;font-weight:800">lumen</b><span style="font-size:10px;font-weight:800;letter-spacing:.12em;opacity:.65">PLATINUM</span></div>
+  <div style="width:36px;height:27px;border-radius:7px;margin-top:17px;background:linear-gradient(135deg,#1b1f24,#3e454d);position:relative;overflow:hidden">
+    <i style="position:absolute;left:0;right:0;top:12px;height:1.5px;background:rgba(255,255,255,.25)"></i><i style="position:absolute;top:0;bottom:0;left:17px;width:1.5px;background:rgba(255,255,255,.25)"></i>
+  </div>
+  <div class="between" style="position:absolute;left:20px;right:20px;bottom:17px">
+    <div><div style="font-size:15px;font-weight:700;letter-spacing:.12em">•••• 4821</div><div style="font-size:10px;font-weight:600;opacity:.6;margin-top:2px">ELİF YILMAZ</div></div>
+    <div style="text-align:right"><div style="font-size:11px;font-weight:800;letter-spacing:.06em">VISA</div><div style="font-size:10px;font-weight:600;opacity:.6;margin-top:2px">12/29</div></div>
+  </div>
+</div></div>
+    <div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-118%);z-index:3;width:50px;height:50px;border-radius:17px;background:#C9F24D;display:flex;align-items:center;justify-content:center;color:#0B0D10;box-shadow:0 16px 40px rgba(201,242,77,.45)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 10-13h-7l0-7Z"/></svg></div>
+  </div>
+  <div class="rel" style="padding:0 26px 34px">
+    <p style="font-size:13px;line-height:1.6;color:#8B95A1">Harcamalarını analiz et, kartlarını yönet ve birikimini takip et — hepsi tek uygulamada.</p>
+    <div class="btn" style="background:#C9F24D;color:#0B0D10;margin-top:18px;height:54px;border-radius:18px">Hemen başla <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></div>
+    <div class="row" style="justify-content:space-between;margin-top:20px">
+      <div class="row gap6"><i style="width:22px;height:5px;border-radius:9px;background:#C9F24D"></i><i style="width:6px;height:5px;border-radius:9px;background:#2A3138"></i><i style="width:6px;height:5px;border-radius:9px;background:#2A3138"></i></div>
+      <span style="font-size:12.5px;color:#8B95A1;font-weight:600">Hesabım var · <span style="color:#F3F6F8">Giriş yap</span></span>
+    </div>
+  </div>
+</div></div></div></div>
+    <div class="col" style="align-items:center;gap:20px"><div class="row gap12"><span class="pill" style="background:rgba(201,242,77,.12);color:#C9F24D;height:26px">02 · Kart yönetimi</span><span style="font-size:14px;color:#B8C0CA;font-weight:600">Limit ve güvenlik kontrolleri</span></div><div class="phone "><div class="island"></div><div class="screen" style="background:#0B0D10;"><div class="sbar" style="color:#fff;background:transparent"><span>9:41</span><svg viewBox="0 0 52 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="1" width="3" height="11" rx="1"/><path d="M25 4.2c2.4-2 6.2-2 8.6 0l-1.3 1.4c-1.7-1.4-4.3-1.4-6 0L25 4.2Zm2.7 2.9c.9-.8 2.3-.8 3.2 0l-1.6 1.8-1.6-1.8Z"/><rect x="38" y="1.5" width="11" height="9" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="40" y="3.5" width="7" height="5" rx="1.2"/><rect x="50" y="4.2" width="1.6" height="3.6" rx=".8"/></svg></div>
+<div class="lm grow rel">
+  <div class="lm-h"><b style="font-size:20px;font-weight:800;letter-spacing:-.02em">Kartlarım</b><div class="lm-icbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></div></div>
+  <div style="padding:16px 18px 0;position:relative">
+    <div style="position:absolute;left:34px;right:34px;top:8px;height:160px;border-radius:24px;background:#232A32;transform:rotate(3deg)"></div>
+    
+<div style="height:164px;border-radius:24px;padding:19px 20px;position:relative;overflow:hidden;background:linear-gradient(135deg,#E4FF86 0%,#BDF25F 38%,#4ED9A0 100%);color:#0B0D10;position:relative;z-index:2">
+  <div style="position:absolute;right:-46px;top:-52px;width:190px;height:190px;border-radius:50%;border:30px solid rgba(11,13,16,.07)"></div>
+  <div style="position:absolute;left:-60px;bottom:-90px;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,.22)"></div>
+  <div class="between rel"><b style="font-size:19px;letter-spacing:-.03em;font-weight:800">lumen</b><span style="font-size:10px;font-weight:800;letter-spacing:.12em;opacity:.65">PLATINUM</span></div>
+  <div style="width:36px;height:27px;border-radius:7px;margin-top:17px;background:linear-gradient(135deg,#1b1f24,#3e454d);position:relative;overflow:hidden">
+    <i style="position:absolute;left:0;right:0;top:12px;height:1.5px;background:rgba(255,255,255,.25)"></i><i style="position:absolute;top:0;bottom:0;left:17px;width:1.5px;background:rgba(255,255,255,.25)"></i>
+  </div>
+  <div class="between" style="position:absolute;left:20px;right:20px;bottom:17px">
+    <div><div style="font-size:15px;font-weight:700;letter-spacing:.12em">•••• 4821</div><div style="font-size:10px;font-weight:600;opacity:.6;margin-top:2px">ELİF YILMAZ</div></div>
+    <div style="text-align:right"><div style="font-size:11px;font-weight:800;letter-spacing:.06em">VISA</div><div style="font-size:10px;font-weight:600;opacity:.6;margin-top:2px">12/29</div></div>
+  </div>
+</div>
+  </div>
+  <div class="row gap8" style="padding:16px 18px 0">
+    <span style="flex:1;text-align:center;font-size:11.5px;font-weight:700;padding:9px 0;border-radius:12px;background:#15191E;border:1px solid rgba(255,255,255,.07);color:#F3F6F8">Fiziksel</span><span style="flex:1;text-align:center;font-size:11.5px;font-weight:700;padding:9px 0;border-radius:12px;background:transparent;border:1px solid rgba(255,255,255,.07);color:#8B95A1">Sanal</span><span style="flex:1;text-align:center;font-size:11.5px;font-weight:700;padding:9px 0;border-radius:12px;background:transparent;border:1px solid rgba(255,255,255,.07);color:#8B95A1">Ek kart</span>
+  </div>
+  <div style="padding:14px 18px 0">
+    <div class="col" style="background:#15191E;border:1px solid rgba(255,255,255,.07);border-radius:20px;padding:2px 16px">
+      <div class="between" style="padding:13px 0;border-bottom:1px solid rgba(255,255,255,.07)"><span style="font-size:13px;font-weight:600">Temassız ödeme</span><div style="width:44px;height:26px;border-radius:99px;background:#C9F24D;position:relative;flex:none"><i style="position:absolute;top:3px;right:3px;width:20px;height:20px;border-radius:50%;background:#0B0D10"></i></div></div><div class="between" style="padding:13px 0;border-bottom:1px solid rgba(255,255,255,.07)"><span style="font-size:13px;font-weight:600">İnternet alışverişi</span><div style="width:44px;height:26px;border-radius:99px;background:#C9F24D;position:relative;flex:none"><i style="position:absolute;top:3px;right:3px;width:20px;height:20px;border-radius:50%;background:#0B0D10"></i></div></div><div class="between" style="padding:13px 0;"><span style="font-size:13px;font-weight:600">Yurt dışı kullanım</span><div style="width:44px;height:26px;border-radius:99px;background:#2A3138;position:relative;flex:none"><i style="position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#8B95A1"></i></div></div>
+    </div>
+  </div>
+  <div style="padding:14px 18px 0">
+    <div class="between"><span style="font-size:12px;color:#8B95A1;font-weight:600">Aylık harcama limiti</span><b style="font-size:12px">₺18.500 / ₺25.000</b></div>
+    <div style="height:7px;border-radius:99px;background:#1D232A;margin-top:9px;position:relative"><div style="width:74%;height:100%;border-radius:99px;background:linear-gradient(90deg,#4ED9A0,#C9F24D)"></div><i style="position:absolute;left:74%;top:50%;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.5)"></i></div>
+  </div>
+</div>
+<div class="lm-tab"><div class="t "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg><span>Ana Sayfa</span></div><div class="t on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20"/></svg><span>Kartlar</span></div><div class="t "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg><span>İstatistik</span></div><div class="t "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><span>Profil</span></div></div></div></div></div>
+    <div class="col" style="align-items:center;gap:20px"><div class="row gap12"><span class="pill" style="background:rgba(201,242,77,.12);color:#C9F24D;height:26px">03 · Analiz</span><span style="font-size:14px;color:#B8C0CA;font-weight:600">Harcama kırılımı</span></div><div class="phone "><div class="island"></div><div class="screen" style="background:#0B0D10;"><div class="sbar" style="color:#fff;background:transparent"><span>9:41</span><svg viewBox="0 0 52 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="1" width="3" height="11" rx="1"/><path d="M25 4.2c2.4-2 6.2-2 8.6 0l-1.3 1.4c-1.7-1.4-4.3-1.4-6 0L25 4.2Zm2.7 2.9c.9-.8 2.3-.8 3.2 0l-1.6 1.8-1.6-1.8Z"/><rect x="38" y="1.5" width="11" height="9" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="40" y="3.5" width="7" height="5" rx="1.2"/><rect x="50" y="4.2" width="1.6" height="3.6" rx=".8"/></svg></div>
+<div class="lm grow rel">
+  <div class="lm-h"><div class="lm-icbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg></div><b style="font-size:16px;font-weight:700">İstatistik</b><div class="lm-icbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10"/><path d="M18 6h2"/><circle cx="16" cy="6" r="2"/><path d="M4 12h4"/><circle cx="10" cy="12" r="2"/><path d="M12 12h8"/><path d="M4 18h12"/><circle cx="18" cy="18" r="2"/></svg></div></div>
+  <div style="padding:18px 19px 0">
+    <div style="font-size:11.5px;color:#8B95A1;font-weight:600">Toplam harcama · Ekim</div>
+    <div class="between" style="margin-top:3px">
+      <div style="font-size:32px;font-weight:800;letter-spacing:-.035em">₺12.480<span style="color:#8B95A1">,00</span></div>
+      <span class="pill" style="background:rgba(255,138,76,.14);color:#FF8A4C"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg> %8,2</span>
+    </div>
+  </div>
+  <div class="card" style="margin:16px 18px 0;background:#15191E;border:1px solid rgba(255,255,255,.07);padding:16px 16px 14px">
+    <div class="between"><b style="font-size:13px;font-weight:700">Haftalık görünüm</b>
+      <div class="row gap4" style="background:#0E1115;border-radius:10px;padding:3px"><span style="font-size:10.5px;font-weight:700;padding:5px 9px;border-radius:8px;color:#8B95A1">Gün</span><span style="font-size:10.5px;font-weight:700;padding:5px 9px;border-radius:8px;background:#C9F24D;color:#0B0D10">Hafta</span><span style="font-size:10.5px;font-weight:700;padding:5px 9px;border-radius:8px;color:#8B95A1">Ay</span></div>
+    </div>
+    <div class="row" style="align-items:flex-end;justify-content:space-between;height:128px;margin-top:14px;padding:0 4px">
+      <div class="col" style="align-items:center;gap:7px;height:100%;justify-content:flex-end"><div style="width:22px;height:38%;border-radius:8px;background:#1D232A;"></div><span style="font-size:10px;color:#8B95A1;font-weight:600">Pzt</span></div><div class="col" style="align-items:center;gap:7px;height:100%;justify-content:flex-end"><div style="width:22px;height:54%;border-radius:8px;background:#1D232A;"></div><span style="font-size:10px;color:#8B95A1;font-weight:600">Sal</span></div><div class="col" style="align-items:center;gap:7px;height:100%;justify-content:flex-end"><div style="width:22px;height:30%;border-radius:8px;background:#1D232A;"></div><span style="font-size:10px;color:#8B95A1;font-weight:600">Çar</span></div><div class="col" style="align-items:center;gap:7px;height:100%;justify-content:flex-end"><div style="width:22px;height:72%;border-radius:8px;background:#1D232A;"></div><span style="font-size:10px;color:#8B95A1;font-weight:600">Per</span></div><div class="col" style="align-items:center;gap:7px;height:100%;justify-content:flex-end"><div style="width:22px;height:48%;border-radius:8px;background:#1D232A;"></div><span style="font-size:10px;color:#8B95A1;font-weight:600">Cum</span></div><div class="col" style="align-items:center;gap:7px;height:100%;justify-content:flex-end"><div style="width:22px;height:96%;border-radius:8px;background:#C9F24D;box-shadow:0 0 24px rgba(201,242,77,.35)"></div><span style="font-size:10px;color:#F3F6F8;font-weight:600">Cmt</span></div><div class="col" style="align-items:center;gap:7px;height:100%;justify-content:flex-end"><div style="width:22px;height:64%;border-radius:8px;background:#1D232A;"></div><span style="font-size:10px;color:#8B95A1;font-weight:600">Paz</span></div>
+    </div>
+  </div>
+  <div style="padding:17px 19px 0">
+    <div class="between" style="margin-bottom:10px"><b style="font-size:14.5px;font-weight:700">Kategoriler</b><span style="font-size:12px;color:#C9F24D;font-weight:700">Tümü</span></div>
+    <div style="margin-bottom:12px"><div class="between" style="margin-bottom:6px"><span style="font-size:12.5px;font-weight:600">Market</span><span style="font-size:12.5px;font-weight:700">₺4.240 <span style="color:#8B95A1;font-weight:600">%34</span></span></div><div style="height:7px;border-radius:99px;background:#1D232A"><div style="width:81.6%;max-width:100%;height:100%;border-radius:99px;background:#FF8A4C"></div></div></div><div style="margin-bottom:12px"><div class="between" style="margin-bottom:6px"><span style="font-size:12.5px;font-weight:600">Ulaşım</span><span style="font-size:12.5px;font-weight:700">₺2.745 <span style="color:#8B95A1;font-weight:600">%22</span></span></div><div style="height:7px;border-radius:99px;background:#1D232A"><div style="width:52.8%;max-width:100%;height:100%;border-radius:99px;background:#6AA6FF"></div></div></div><div style="margin-bottom:12px"><div class="between" style="margin-bottom:6px"><span style="font-size:12.5px;font-weight:600">Eğlence</span><span style="font-size:12.5px;font-weight:700">₺2.246 <span style="color:#8B95A1;font-weight:600">%18</span></span></div><div style="height:7px;border-radius:99px;background:#1D232A"><div style="width:43.199999999999996%;max-width:100%;height:100%;border-radius:99px;background:#B39BFF"></div></div></div>
+  </div>
+</div>
+<div class="lm-tab"><div class="t "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg><span>Ana Sayfa</span></div><div class="t "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20"/></svg><span>Kartlar</span></div><div class="t on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg><span>İstatistik</span></div><div class="t "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><span>Profil</span></div></div></div></div></div>
+  </div>
+  <div class="bd-foot"><span>lumen · UI/UX Case Study</span><span>02 — Ekranlar</span></div>
+</div></body></html>
